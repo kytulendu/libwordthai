@@ -1,6 +1,6 @@
 # Khum Thai (คำไทย) Word Processor
 
-![Khum Thai Word Processor Editor](./resources/rlab_main_menu.png)
+![Khum Thai Word Processor Editor](./resources/kt_editor.png)
 
 Khum Thai Word Processor Editor
 
