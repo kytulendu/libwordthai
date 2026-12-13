@@ -8,7 +8,9 @@ Computer Union Word 1.5d Main Menu
 
 Computer Union Word 1.5d Document Editor
 
-Computer Union Word is a Thai/English word processor from Computer Union Co., Ltd.
+Thai/English word processor developed by Supachai Wongphan (ศุภชัย วงษ์ปาน) for Computer Union Co., Ltd.
+
+This software was develop from Apple II version of WordRama (predecessor to Rama SpellCheck), developed by Thaweesak Chanwittayanuchit, by translate assembly code from 6502 to 8086.
 
 Gold Star and IBM PS/2 Model 30, 50, 60 version is avaliable.
 
