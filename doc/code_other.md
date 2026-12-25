@@ -23,13 +23,15 @@ Also known as Thai EBCDIC.
 | Ex | \ |  ๊ | S | T | U | V | W | X | Y | Z | ๅ | ๆ |  ็ |  ่ |  ้ |  ๊ |
 | Fx | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |  ๋ |  ์ |  ํ |  ๋ |  ์ |   |
 
-## COMEDP or Fujitsu (Fujitsu Micro 8?)
+## COMEDP or Fujitsu (Fujitsu Micro 8)
 
 From "ประวัติและแนวทางการจัดมาตรฐานรหัสอักษรไทย ตอนที่ 1" article in "ไมโคร อิเลคทรอนิคส์" magazine, issue 8.
 
-**Note:**
+**Note:** May not correct due to how faded of the print are.
 
-May not correct due to how faded of the print are.
+This Thai character encoding is the worst.
+
+Why the developer "design" it like this? The extended character code are correspond to the keyboard output on the Fujitsu Micro 8.
 
 |    | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
 |:--:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
