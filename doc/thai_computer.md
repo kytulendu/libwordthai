@@ -70,22 +70,28 @@
 สำหรับภาษาไทย 17 หรือ 25 บรรทัดแบบเท็กซ์โหมดกับการ์ดจอเฮอร์คิวลิสนั้น จะดัดแปลงวงจรให้ CRTC เห็น VRAM ในเท็กซ์โหมดจาก 4KB ให้เป็น 8KB และโปรแกรม CRTC ให้ทำงานแบบ interlace mode คล้ายกับการดัดแปลงการ์ดจอโมโนโครม
 ท้ายยุคของการ์ดจอโมโนโครมภาษาไทย (การ์ดภาษาไทย) ก็มีการ์ด iRC Monochrome Graphic Card (Thai Standard) ของ บริษัท iRC ออกวางขายในปี พ.ศ. 2531 การ์ดภาษาไทยตัวนี้ใช้ชิปการ์ดจอของ Tseng Labs ET1000 ดัดแปลงวงจรมาจากการ์ดจอ DFI MG-150
 
-ต่อมาในปี พ.ศ. 2527 ก็มีการ์ดจอ EGA ออกวางขาย  ในปี พ.ศ. 2530 ทาง IBM ก็ออกคอมพิวเตอร์ IBM PS/2 ที่มีการ์ดจอ VGA ออนบอร์ดเป็นมาตรฐานของเครื่องรุ่นนี้  ซึ่งการ์ดจอ EGA และ VGA สามารถทำ Soft Font ได้ ทำให้สามารถทำระบบภาษาไทย 25 บรรทัดด้วยซอฟต์แวร์อย่างเดียวโดยที่ไม่ต้องแก้ไขฮาร์ดแวร์ได้เลย  ระบบภาษาไทย EGA และ VGA จะเป็นไดรเวอร์ TSR มักใช้กับฮาร์ดล็อคหรือดองเกิลที่ต้องเสียบกับพอร์ตพริ๊นเตอร์เมื่อรันไดรเวอร์เพื่อป้องกันการก๊อปปี้
+ต่อมาในปี พ.ศ. 2527 ก็มีการ์ดจอ EGA ออกวางขาย  และในปี พ.ศ. 2530 ทาง IBM ก็ออกคอมพิวเตอร์ IBM PS/2 ที่มีการ์ดจอ VGA ออนบอร์ดเป็นมาตรฐานของเครื่องรุ่นนี้  ซึ่งการ์ดจอ EGA และ VGA สามารถทำ Soft Font ได้ ทำให้สามารถทำระบบภาษาไทย 25 บรรทัดด้วยซอฟต์แวร์อย่างเดียวโดยที่ไม่ต้องแก้ไขฮาร์ดแวร์ได้เลย  ระบบภาษาไทย EGA และ VGA จะเป็นไดรเวอร์ TSR (Terminated and Stay Resident) มักใช้ร่วมกับฮาร์ดล็อคหรือดองเกิลที่ต้องเสียบกับพอร์ตพริ๊นเตอร์เมื่อรันไดรเวอร์เพื่อป้องกันการก๊อปปี้
 
-ไดรเวอร์ภาษาไทย EGA/VGA ก็จะมี
+ไดรเวอร์ภาษาไทย EGA/VGA แบบ TSR ก็จะมี
 
-* AXTHAI (Actinix Co.,Ltd.)
-* iRC VGA Pro aka. ThaiPro (International Research Corporation Co.,Ltd. (iRC))
-* MicroWiz Dyna Key, MicroWiz XTRA
-* Olympia Thai driver (EGA) (DOS 36 Co., Ltd.)
-* Powersoft Thai Professional
-* RLAB Thai Driver (R.LAB & Consultant Co., Ltd.)
-* Thai Driver for IBM PS2 (Computer Union Co., Ltd.)
+* AxTHAI (Actinix Co.,Ltd.)
+* GTHAI (Thai 25 line VGA driver from Gary Butler, based on a disassembled version of VTHAI)
+* iRC Auto III Plus (International Research Corporation Co.,Ltd. (iRC))
+* iRC COLOR EGA VGA
+* iRC VGA Pro aka. ThaiPro
+* MicroWiz DYNA KEY (The MicroWiz Systems Co.,Ltd.)
+* MicroWiz MEGA-V DYNA
+* MicroWiz XTRA MEGA-V
+* Olympia Thai driver (EGA) (DOS 36 Co.,Ltd.)
+* Powersoft Thai Professional EGA VGA (Powersoft Co.,Ltd.)
+* RLAB Thai Driver (R.LAB & Consultant Co.,Ltd.)
+* Thai Driver for IBM PS2 (Computer Union Co.,Ltd.)
 * Thai Driver for IBM PS2 (Metro System Co.,Ltd., พัฒนาจาก R.LAB Thai Driver)
+* Thai Driver for IBM PS2 (SCT Computer Thai System/2 พัฒนาโดย บริษัท SCT Computer)
 * Thai System Manager (TSM) for DOS (ThaiSoft Co.,Ltd.)
-* THAILS ของ MS-DOS 6.22 Thai Edition (พัฒนาโดย บริษัท iRC)
+* ThaiLS (Thai Language Support) ของ MS-DOS 6.22 Thai Edition (พัฒนาโดย บริษัท iRC)
 * TSCC Plus VGA EGA (Summit Computer Co.,Ltd.)
-* Venus Thai Driver (Computer Union Co., Ltd.)
+* Venus Thai Driver (Computer Union Co.,Ltd., พัฒนาจาก VTHAI 2.x)
 * VTHAI (วิชัย ปฏิภาภรณ์)
 
 นอกจากนี้ยังมีการ์ดภาษาไทยสำหรับ VGA ของ บริษัท R&D (บริษัทนี้ทำการ์ดป้องกันไวรัส AVC-2000/AVC-4000/AVC-5000) ชื่อ R&D Thai On Board VGA ซึ่งเป็นการ์ด ISA มีรอมบรรจุ BIOS ภาษาไทย เมื่อเสียบลงเครื่อง เปิดเครื่องมาแล้วจะสามารถใช้งานภาษาไทยได้ทันที โดยไม่ต้องโหลดไดรเวอร์ภาษาไทย
@@ -100,8 +106,8 @@
 
 ## Microsoft Windows ภาษาไทย
 
-ระบบภาษาไทยสำหรับ Microsoft Windows เริ่มมีการศึกษาพัฒนาโดย ภาณุทัต เตชะเสน จากบริษัท 315 จำกัด ตั้งแต่ยุค Windows 1.0 จนกระทั่ง Windows 2.0 ออกวางขาย จึงได้พัฒนาโปรแกรม tofWrite (Three-One-Five) ซึ่งเป็นโปรแกรมเวิร์ดโปรเซสเซอร์ภาษาไทยบน Microsoft Windows โปรแกรมแรก โปรแกรมนี้เลียนแบบมาจากโปรแกรม Microsoft Write วางขายในราคา 15,000 บาท
-ต่อมาได้มีการพัฒนาโปรแกรม tofOrchid-2 ซึ่งเป็นโปรแกรม Desktop Publishing ภาษาไทยโปรแกรมแรกบน Microsoft Windows โปรแกรมนี้เลียนแบบมาจากโปรแกรม Aldus PageMaker วางขายในปี พ.ศ. 2529 ในราคา 35,000 บาท
+ระบบภาษาไทยสำหรับ Microsoft Windows เริ่มมีการศึกษาพัฒนาโดย ภาณุทัต เตชะเสน จากบริษัท 315 จำกัด ตั้งแต่ยุค Windows 1.0 จนกระทั่ง Windows 2.0 ออกวางขาย จึงได้พัฒนาโปรแกรม tofWrite (Three-One-Five) ซึ่งเป็นโปรแกรมเวิร์ดโปรเซสเซอร์ภาษาไทยบน Microsoft Windows โปรแกรมแรก โปรแกรมนี้เลียนแบบการทำงานและหน้าตามาจากโปรแกรม Microsoft Write วางขายในราคา 15,000 บาท
+ต่อมาได้มีการพัฒนาโปรแกรม tofOrchid-2 ซึ่งเป็นโปรแกรม Desktop Publishing ภาษาไทยโปรแกรมแรกบน Microsoft Windows โปรแกรมนี้เลียนแบบการทำงานและหน้าตามาจากโปรแกรม Aldus PageMaker วางขายในราคา 35,000 บาท
 ต่อมา Windows 3.0 ได้ออกวางขายในเวลาเพียง 4 เดือน ได้ออก ThaiWin 1.01 (พ.ศ. 2534) ซึ่งระบบภาษาไทยสำหรับ Microsoft Windows ตัวแรก
 
 ส่วน Windows Thai Edition รุ่นแรกที่ออกมาคือ Windows 3.0a Thai Edition พัฒนาโดย Microsoft, International Research Corporation (iRC) และ MicroWiz จัดจำหน่ายโดย The Value Systems (พ.ศ. 2534)
@@ -110,7 +116,7 @@
 
 ถึงแม้ว่าจะมี Windows 3.1 Thai Edition แล้วก็ตาม ก็มีผู้พัฒนาระบบภาษาไทยสำหรับ Windows 3.1 อยู่ โดยจะมี หน้าต่างแบบไทยไทย (Archanetic Thai System), Thai System Manager for Windows (TSMW) ของ บริษัท ThaiSoft และ ThaiWin 2.1 หรือ 3.1 ของ บริษัท 315
 
-ส่วน Windows 95 แม้จะมี Windows 95 Thai Edition ก็มีผู้พัฒนาระบบภาษาไทยอยู่ คือ ThaiMaster 95 ของบริษัท Solution Master ซึ่งบริษัทนี้ได้พัฒนาระบบภาษาไทย ThaiMaster NT สำหรับ Windows NT 4.0 ด้วย
+ส่วน Windows 95 แม้ทาง Microsoft ออก Windows 95 Thai Edition  ก็ยังมีผู้พัฒนาระบบภาษาไทยอยู่ คือ ThaiMaster 95 ของบริษัท Solution Master ซึ่งบริษัทนี้ได้พัฒนาระบบภาษาไทย ThaiMaster NT สำหรับ Windows NT 4.0 ด้วย
 
 Microsoft Windows Thai Edition ที่พัฒนาโดย Microsoft ได้แก่
 
@@ -144,6 +150,7 @@ Microsoft Windows Thai Edition ที่พัฒนาโดย Microsoft ไ�
 * ภาษาไทยสำหรับระบบปฏิบัติการ UNIX (เช่น SGI IRIX, SUN)
 * ภาษาไทยสำหรับระบบปฏิบัติการ Linux (โครงการ Linux TLE)
 * ภาษาไทยสำหรับระบบปฏิบัติการ Windows CE และ Windows Mobile (ThaiWinCE)
+* ภาษาไทยสำหรับระบบปฏิบัติการ PlamOS
 
 ## อ้างอิง
 
